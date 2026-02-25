@@ -1,0 +1,24 @@
+{
+  "name": "kanban-todo-app",
+  "version": "1.0.0",
+  "description": "A Kanban-style todo list with drag-and-drop functionality and Express backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "kanban",
+    "todo",
+    "express",
+    "drag-and-drop"
+  ],
+  "author": "Kanban Todo App",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2"
+  }
+}

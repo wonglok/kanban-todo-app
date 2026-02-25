@@ -1,0 +1,26 @@
+{
+  "columns": [
+    {
+      "id": "todo",
+      "title": "To Do",
+      "cards": []
+    },
+    {
+      "id": "inprogress",
+      "title": "In Progress",
+      "cards": [
+        {
+          "id": "mm236hl4aue7reuac1g",
+          "title": "hi",
+          "description": "how",
+          "date": "2/25/2026"
+        }
+      ]
+    },
+    {
+      "id": "done",
+      "title": "Done",
+      "cards": []
+    }
+  ]
+}
